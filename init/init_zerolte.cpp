@@ -61,36 +61,36 @@ void property_override_dual(char const system_prop[], char const vendor_prop[],
 void vendor_load_properties() {
     std::string bootloader = android::base::GetProperty("ro.bootloader", "");
 
-    if (bootloader.find("G920F") == 0) {
-    	property_override("ro.product.device", "zerofltexx");
-    } else if (bootloader.find("G920I") == 0) {
-    	property_override("ro.product.device", "zerofltedv");
-    } else if (bootloader.find("G920K") == 0) {
-    	property_override("ro.product.device", "zerofltktt");
-    } else if (bootloader.find("G920L") == 0) {
-    	property_override("ro.product.device", "zerofltelgt");
-    } else if (bootloader.find("G920S") == 0) {
-    	property_override("ro.product.device", "zeroflteskt");
-    } else if (bootloader.find("G920W8") == 0) {
-    	property_override("ro.product.device", "zerofltebmc");
-    } else if (bootloader.find("G920T") == 0) {
-    	property_override("ro.product.device", "zerofltetmo");
-    } else if (bootloader.find("G920A") == 0) {
-    	property_override("ro.product.device", "zeroflteatt");
-    } else if (bootloader.find("G9200") == 0) {
-    	property_override("ro.product.device", "zerofltechn");
-    } else if (bootloader.find("G9208") == 0) {
-    	property_override("ro.product.device", "zerofltechn");
-    } else if (bootloader.find("G9209") == 0) {
-    	property_override("ro.product.device", "zerofltectc");
-    } else if (bootloader.find("G920P") == 0) {
-    	property_override("ro.product.device", "zerofltespr");
-    } else if (bootloader.find("G920R4") == 0) {
-    	property_override("ro.product.device", "zeroflteusc");
-    } else if (bootloader.find("G920R6") == 0) {
-    	property_override("ro.product.device", "zerofltelra");
-    } else if (bootloader.find("G920R7") == 0) {
-    	property_override("ro.product.device", "zeroflteacg");
+    if (bootloader.find("G925F") == 0) {
+    	property_override("ro.product.device", "zeroltexx");
+    } else if (bootloader.find("G925I") == 0) {
+    	property_override("ro.product.device", "zeroltedv");
+    } else if (bootloader.find("G925K") == 0) {
+    	property_override("ro.product.device", "zeroltektt");
+    } else if (bootloader.find("G925L") == 0) {
+    	property_override("ro.product.device", "zeroltelgt");
+    } else if (bootloader.find("G925S") == 0) {
+    	property_override("ro.product.device", "zerolteskt");
+    } else if (bootloader.find("G925W8") == 0) {
+    	property_override("ro.product.device", "zeroltebmc");
+    } else if (bootloader.find("G925T") == 0) {
+    	property_override("ro.product.device", "zeroltetmo");
+    } else if (bootloader.find("G9250") == 0) {
+    	property_override("ro.product.device", "zeroltechn");
+    } else if (bootloader.find("G9258") == 0) {
+    	property_override("ro.product.device", "zeroltechn");
+    } else if (bootloader.find("G9259") == 0) {
+    	property_override("ro.product.device", "zeroltectc");
+    } else if (bootloader.find("G925P") == 0) {
+    	property_override("ro.product.device", "zeroltespr");
+    } else if (bootloader.find("G925R4") == 0) {
+    	property_override("ro.product.device", "zerolteusc");
+    } else if (bootloader.find("G925R6") == 0) {
+    	property_override("ro.product.device", "zeroltelra");
+    } else if (bootloader.find("G925R7") == 0) {
+    	property_override("ro.product.device", "zerolteacg");
+    } else if (bootloader.find("G925V") == 0) {
+    	property_override("ro.product.device", "zeroltevzw");
     }
     
 }

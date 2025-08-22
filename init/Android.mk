@@ -22,7 +22,7 @@ LOCAL_MODULE_TAGS := optional
 LOCAL_C_INCLUDES := \
 	system/core/base/include \
 	system/core/init
-LOCAL_SRC_FILES := init_zeroflte.cpp
-LOCAL_MODULE := libinit_zeroflte
+LOCAL_SRC_FILES := init_zerolte.cpp
+LOCAL_MODULE := libinit_zerolte
 
 include $(BUILD_STATIC_LIBRARY)
