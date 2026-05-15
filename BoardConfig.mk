@@ -62,6 +62,8 @@ LZMA_RAMDISK_TARGETS := recovery
 TW_USE_NEW_MINADBD := true
 TW_EXCLUDE_PYTHON := true
 TW_EXCLUDE_TWRPAPP := true
+ALLOW_MISSING_DEPENDENCIES=true
+BOARD_SUPPRESS_SECURE_ERASE := true
 
 # exFAT drivers included in the kernel
 TW_NO_EXFAT_FUSE := true
